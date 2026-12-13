@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="vi" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hồ sơ năng lực (CV) | Đào Huy Cừ (Cừ Đào)</title>
-  <meta name="description" content="Hồ sơ học vấn, kinh nghiệm làm việc và kỹ năng chuyên môn của Đào Huy Cừ (Cừ Đào, MPH) - Phân tích dữ liệu y tế công cộng.">
+  <meta name="description"
+    content="Hồ sơ học vấn, kinh nghiệm làm việc và kỹ năng chuyên môn của Đào Huy Cừ (Cừ Đào, MPH) - Giám sát, đánh giá và phân tích dữ liệu.">
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -31,47 +33,81 @@
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
-<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen flex flex-col transition-colors duration-200">
+
+<body
+  class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen flex flex-col transition-colors duration-200">
 
   <!-- Navigation Bar -->
-  <header class="sticky top-0 z-50 glass-nav bg-white/80 dark:bg-slate-900/80 border-b border-slate-200 dark:border-slate-800">
+  <header
+    class="sticky top-0 z-50 glass-nav bg-white/80 dark:bg-slate-900/80 border-b border-slate-200 dark:border-slate-800">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
       <a href="index.html" class="flex items-center space-x-3 group">
-        <div class="w-10 h-10 rounded-full overflow-hidden ring-2 ring-blue-500/30 group-hover:ring-blue-500 transition">
+        <div
+          class="w-10 h-10 rounded-full overflow-hidden ring-2 ring-blue-500/30 group-hover:ring-blue-500 transition">
           <img src="assets/img/prof_pic.jpg" alt="Đào Huy Cừ (Cừ Đào)" class="w-full h-full object-cover">
         </div>
         <div>
           <span class="font-bold text-lg text-slate-900 dark:text-white tracking-tight">Đào Huy Cừ</span>
-          <span class="hidden sm:inline-block text-xs text-blue-600 dark:text-blue-400 font-medium ml-1.5 px-2 py-0.5 bg-blue-50 dark:bg-blue-950/60 rounded-full border border-blue-200 dark:border-blue-900">MPH</span>
+          <span
+            class="hidden sm:inline-block text-xs text-blue-600 dark:text-blue-400 font-medium ml-1.5 px-2 py-0.5 bg-blue-50 dark:bg-blue-950/60 rounded-full border border-blue-200 dark:border-blue-900">MPH</span>
         </div>
       </a>
 
       <!-- Desktop Nav -->
       <nav class="hidden md:flex items-center space-x-1 lg:space-x-2">
-        <a href="index.html" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Giới thiệu</a>
-        <a href="projects.html" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Dự án</a>
-        <a href="publications.html" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Công bố khoa học</a>
-        <a href="cv.html" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-blue-600 dark:text-blue-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Hồ sơ (CV)</a>
+        <a href="index.html"
+          class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Giới
+          thiệu</a>
+        <a href="projects.html"
+          class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Dự
+          án</a>
+        <a href="publications.html"
+          class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Công
+          bố khoa học</a>
+        <a href="cv.html"
+          class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-blue-600 dark:text-blue-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Hồ
+          sơ (CV)</a>
       </nav>
 
       <!-- Right Controls -->
       <div class="flex items-center space-x-2">
-        <button type="button" class="theme-toggle p-2 rounded-lg text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Đổi giao diện sáng/tối">
-          <svg class="theme-icon-light w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
-          <svg class="theme-icon-dark w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+        <button type="button"
+          class="theme-toggle p-2 rounded-lg text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+          aria-label="Đổi giao diện sáng/tối">
+          <svg class="theme-icon-light w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z">
+            </path>
+          </svg>
+          <svg class="theme-icon-dark w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+          </svg>
         </button>
-        <button id="mobile-menu-btn" type="button" class="md:hidden p-2 rounded-lg text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Mở menu">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        <button id="mobile-menu-btn" type="button"
+          class="md:hidden p-2 rounded-lg text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+          aria-label="Mở menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
         </button>
       </div>
     </div>
 
     <!-- Mobile Dropdown -->
-    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 px-4 pt-2 pb-4 space-y-1">
-      <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Giới thiệu</a>
-      <a href="projects.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Dự án</a>
-      <a href="publications.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Công bố khoa học</a>
-      <a href="cv.html" class="block px-3 py-2 rounded-md text-base font-medium text-blue-600 dark:text-blue-400">Hồ sơ (CV)</a>
+    <div id="mobile-menu"
+      class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 px-4 pt-2 pb-4 space-y-1">
+      <a href="index.html"
+        class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Giới
+        thiệu</a>
+      <a href="projects.html"
+        class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Dự
+        án</a>
+      <a href="publications.html"
+        class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Công
+        bố khoa học</a>
+      <a href="cv.html" class="block px-3 py-2 rounded-md text-base font-medium text-blue-600 dark:text-blue-400">Hồ sơ
+        (CV)</a>
     </div>
   </header>
 
@@ -80,11 +116,14 @@
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <div class="text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400 mb-1">Curriculum vitae</div>
-          <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">Hồ sơ năng lực (CV)</h1>
+          <div class="text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400 mb-1">Curriculum
+            vitae</div>
+          <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">Hồ sơ năng lực
+            (CV)</h1>
         </div>
         <div>
-          <a href="mailto:huycubn119@gmail.com" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-blue-600 hover:bg-blue-700 text-white shadow-sm transition">
+          <a href="mailto:huycubn119@gmail.com"
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-blue-600 hover:bg-blue-700 text-white shadow-sm transition">
             <i class="fas fa-envelope"></i> Liên hệ cộng tác
           </a>
         </div>
@@ -97,29 +136,39 @@
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
 
       <!-- Section: Executive Summary -->
-      <section class="bg-white dark:bg-slate-900 rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-3">
+      <section
+        class="bg-white dark:bg-slate-900 rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-3">
         <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2.5">
           <i class="fas fa-user-tie text-blue-500"></i> Tóm tắt chuyên môn
         </h2>
         <p class="text-sm md:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-          Phân tích dữ liệu y tế công cộng với kinh nghiệm làm việc trong các nghiên cứu định lượng và điều tra quốc gia (tập trung vào bệnh hô hấp và phòng chống lao tại Việt Nam). Có hơn 1 năm làm cán bộ giám sát và đánh giá (MEL officer), tham gia xây dựng chỉ số theo dõi chương trình can thiệp. Làm việc thường xuyên với dữ liệu nghiên cứu, xử lý số liệu thống kê và xây dựng báo cáo, dashboard.
+          Phân tích dữ liệu y tế công cộng với kinh nghiệm làm việc trong các nghiên cứu định lượng và điều tra quốc gia
+          . Có nhiều năm làm cán bộ giám sát và đánh giá (Monitoring and Evaluation), tham gia xây dựng chỉ số theo dõi
+          chương trình/dự án can thiệp. Làm việc thường xuyên với dữ liệu nghiên
+          cứu, xử lý số liệu thống kê và xây dựng báo cáo, dashboard.
         </p>
       </section>
 
       <!-- Section: Education -->
-      <section class="bg-white dark:bg-slate-900 rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
+      <section
+        class="bg-white dark:bg-slate-900 rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
         <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2.5">
           <i class="fas fa-graduation-cap text-emerald-500"></i> Quá trình học vấn
         </h2>
 
         <div class="relative pl-6 border-l-2 border-emerald-500/40 space-y-6">
           <div class="relative group">
-            <div class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-emerald-500 ring-4 ring-white dark:ring-slate-900"></div>
-            <div class="flex flex-wrap items-center justify-between gap-1">
-              <h3 class="text-base font-bold text-slate-900 dark:text-white">Thạc sĩ Y tế công cộng (Master of Public Health - MPH)</h3>
-              <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-900">2021 — 2023</span>
+            <div
+              class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-emerald-500 ring-4 ring-white dark:ring-slate-900">
             </div>
-            <p class="text-sm font-medium text-slate-700 dark:text-slate-300 mt-1">Đại học Y Hà Nội (Hanoi Medical University)</p>
+            <div class="flex flex-wrap items-center justify-between gap-1">
+              <h3 class="text-base font-bold text-slate-900 dark:text-white">Thạc sĩ Y tế công cộng (MPH)</h3>
+              <span
+                class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-900">2021
+                — 2023</span>
+            </div>
+            <p class="text-sm font-medium text-slate-700 dark:text-slate-300 mt-1">Đại học Y Hà Nội (Hanoi Medical
+              University)</p>
             <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
               Dịch tễ học, thống kê sinh học, thiết kế điều tra mẫu và quản lý chương trình y tế công cộng.
             </p>
@@ -128,7 +177,8 @@
       </section>
 
       <!-- Section: Technical Skills -->
-      <section class="bg-white dark:bg-slate-900 rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
+      <section
+        class="bg-white dark:bg-slate-900 rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
         <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2.5">
           <i class="fas fa-code text-blue-500"></i> Kỹ năng chuyên môn
         </h2>
@@ -137,22 +187,38 @@
           <!-- Col 1 -->
           <div class="space-y-4">
             <div>
-              <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-2">Phần mềm và ngôn ngữ thống kê</h3>
+              <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-2">Phần
+                mềm và ngôn ngữ thống kê</h3>
               <div class="flex flex-wrap gap-2">
-                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Stata (advanced)</span>
-                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">R language</span>
-                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">SQL queries</span>
-                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Python for data analysis</span>
+                <span
+                  class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Stata
+                  (advanced)</span>
+                <span
+                  class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">R
+                  language</span>
+                <span
+                  class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">SQL
+                  queries</span>
+                <span
+                  class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Python
+                  for data analysis</span>
               </div>
             </div>
 
             <div>
-              <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-2">Trực quan hóa dữ liệu và báo cáo</h3>
+              <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-2">Trực
+                quan hóa dữ liệu và báo cáo</h3>
               <div class="flex flex-wrap gap-2">
-                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Tableau Desktop / Public</span>
-                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">PowerBI</span>
-                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Google Looker Studio</span>
-                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">ggplot2</span>
+                <span
+                  class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Tableau
+                  Desktop / Public</span>
+                <span
+                  class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">PowerBI</span>
+                <span
+                  class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Google
+                  Looker Studio</span>
+                <span
+                  class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">ggplot2</span>
               </div>
             </div>
           </div>
@@ -160,15 +226,16 @@
           <!-- Col 2 -->
           <div class="space-y-4">
             <div>
-              <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-2">Giải thuật và kỹ thuật dữ liệu</h3>
+              <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-2">Giải
+                thuật và kỹ thuật dữ liệu</h3>
               <ul class="space-y-1.5 text-xs text-slate-600 dark:text-slate-300">
                 <li class="flex items-center gap-2">
                   <i class="fas fa-check text-emerald-500"></i>
-                  <span>Khử trùng lặp bản ghi (data deduplication)</span>
+                  <span>Khử trùng lặp bản ghi</span>
                 </li>
                 <li class="flex items-center gap-2">
                   <i class="fas fa-check text-emerald-500"></i>
-                  <span>Liên kết hồ sơ bệnh nhân (record linkage)</span>
+                  <span>Liên kết hồ sơ bệnh nhân</span>
                 </li>
                 <li class="flex items-center gap-2">
                   <i class="fas fa-check text-emerald-500"></i>
@@ -176,21 +243,28 @@
                 </li>
                 <li class="flex items-center gap-2">
                   <i class="fas fa-check text-emerald-500"></i>
-                  <span>Phân tích dữ liệu khảo sát phức hợp (survey weighting)</span>
+                  <span>Phân tích dữ liệu khảo sát</span>
                 </li>
                 <li class="flex items-center gap-2">
                   <i class="fas fa-check text-emerald-500"></i>
-                  <span>Gán giá trị khuyết thiếu (missing data imputation)</span>
+                  <span>Xử lý giá trị khuyết thiếu (missing data imputation)</span>
                 </li>
               </ul>
             </div>
 
             <div>
-              <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-2">Quản lý dự án và giám sát</h3>
+              <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-2">Quản lý
+                dự án và giám sát</h3>
               <div class="flex flex-wrap gap-2">
-                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Monitoring & evaluation (M&E)</span>
-                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Data quality audit (DQA)</span>
-                <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Field survey coordination</span>
+                <span
+                  class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Monitoring
+                  & evaluation (M&E)</span>
+                <span
+                  class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Data
+                  quality audit (DQA)</span>
+                <span
+                  class="px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Field
+                  survey coordination</span>
               </div>
             </div>
           </div>
@@ -198,29 +272,38 @@
       </section>
 
       <!-- Section: Academic Projects -->
-      <section class="bg-white dark:bg-slate-900 rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+      <section
+        class="bg-white dark:bg-slate-900 rounded-2xl p-6 md:p-8 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
         <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2.5">
           <i class="fas fa-cubes text-purple-500"></i> Dự án cá nhân
         </h2>
 
         <div class="space-y-4">
-          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/80">
+          <div
+            class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/80">
             <div class="flex items-center justify-between">
               <h3 class="font-bold text-slate-900 dark:text-white text-base">V-MEDARCHIVE</h3>
-              <a href="https://vmed-archieve.web.app" target="_blank" class="text-xs text-blue-600 dark:text-blue-400 font-semibold hover:underline">vmed-archieve.web.app &rarr;</a>
+              <a href="https://vmed-archieve.web.app" target="_blank"
+                class="text-xs text-blue-600 dark:text-blue-400 font-semibold hover:underline">vmed-archieve.web.app
+                &rarr;</a>
             </div>
             <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">
-              Trang tra cứu hơn 45.000 bài báo từ các tạp chí y học Việt Nam trong danh mục HĐGSNN, hỗ trợ tìm kiếm Boolean và tóm tắt bằng Gemini.
+              Trang tra cứu hơn 45.000 bài báo (1997-2026) từ các tạp chí y học Việt Nam trong danh mục HĐGSNN.
             </p>
           </div>
 
-          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/80">
+          <div
+            class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/80">
             <div class="flex items-center justify-between">
-              <h3 class="font-bold text-slate-900 dark:text-white text-base">Kênh YouTube "Thực hành Thống kê Y sinh"</h3>
-              <a href="https://youtube.com/@thuchanhthongkeysinh" target="_blank" class="text-xs text-red-600 dark:text-red-400 font-semibold hover:underline">youtube.com/@thuchanhthongkeysinh &rarr;</a>
+              <h3 class="font-bold text-slate-900 dark:text-white text-base">Kênh YouTube "Thực hành Thống kê Y sinh"
+              </h3>
+              <a href="https://youtube.com/@thuchanhthongkeysinh" target="_blank"
+                class="text-xs text-red-600 dark:text-red-400 font-semibold hover:underline">youtube.com/@thuchanhthongkeysinh
+                &rarr;</a>
             </div>
             <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">
-              Chia sẻ video hướng dẫn thực hành phân tích số liệu y học, xử lý biến số và mô hình hồi quy trên Stata và R.
+              Chia sẻ video hướng dẫn thực hành phân tích số liệu y học, xử lý biến số và mô hình hồi quy trên Stata và
+              R.
             </p>
           </div>
         </div>
@@ -230,13 +313,15 @@
   </main>
 
   <!-- Footer -->
-  <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 py-8 text-center text-sm text-slate-500 dark:text-slate-400">
+  <footer
+    class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 py-8 text-center text-sm text-slate-500 dark:text-slate-400">
     <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <p>&copy; 2026 Đào Huy Cừ (Cừ Đào).</p>
+      <p>&copy; 2026 Đào Huy Cừ (Cu Dao).</p>
       <div class="flex items-center space-x-4">
-        <a href="https://github.com/dhcvn" target="_blank" class="hover:text-slate-800 dark:hover:text-slate-200"><i class="fab fa-github"></i> GitHub</a>
-        <a href="https://linkedin.com/in/cu-dao-huy-b4b6aa13a" target="_blank" class="hover:text-slate-800 dark:hover:text-slate-200"><i class="fab fa-linkedin"></i> LinkedIn</a>
-        <a href="mailto:huycubn119@gmail.com" class="hover:text-slate-800 dark:hover:text-slate-200"><i class="fas fa-envelope"></i> Liên hệ</a>
+        <a href="https://github.com/dhcvn" target="_blank" class="hover:text-slate-800 dark:hover:text-slate-200"><i
+            class="fab fa-github"></i> GitHub</a>
+        <a href="mailto:huycubn119@gmail.com" class="hover:text-slate-800 dark:hover:text-slate-200"><i
+            class="fas fa-envelope"></i> Liên hệ</a>
       </div>
     </div>
   </footer>
@@ -244,4 +329,5 @@
   <!-- Scripts -->
   <script src="assets/js/main.js"></script>
 </body>
+
 </html>

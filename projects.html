@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="vi" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dự án nghiên cứu & dữ liệu | Đào Huy Cừ (Cừ Đào)</title>
-  <meta name="description" content="Các dự án dữ liệu y tế công cộng của Đào Huy Cừ (Cừ Đào): trang tra cứu bài báo y học V-MEDARCHIVE, dashboard Power BI, Looker Studio và Tableau Public.">
+  <meta name="description"
+    content="Các dự án dữ liệu y tế công cộng của Đào Huy Cừ (Cừ Đào): trang tra cứu bài báo y học V-MEDARCHIVE, dashboard Power BI, Looker Studio và Tableau Public.">
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -31,54 +33,89 @@
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
-<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen flex flex-col transition-colors duration-200">
+
+<body
+  class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen flex flex-col transition-colors duration-200">
 
   <!-- Navigation Bar -->
-  <header class="sticky top-0 z-50 glass-nav bg-white/80 dark:bg-slate-900/80 border-b border-slate-200 dark:border-slate-800">
+  <header
+    class="sticky top-0 z-50 glass-nav bg-white/80 dark:bg-slate-900/80 border-b border-slate-200 dark:border-slate-800">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
       <a href="index.html" class="flex items-center space-x-3 group">
-        <div class="w-10 h-10 rounded-full overflow-hidden ring-2 ring-blue-500/30 group-hover:ring-blue-500 transition">
+        <div
+          class="w-10 h-10 rounded-full overflow-hidden ring-2 ring-blue-500/30 group-hover:ring-blue-500 transition">
           <img src="assets/img/prof_pic.jpg" alt="Đào Huy Cừ (Cừ Đào)" class="w-full h-full object-cover">
         </div>
         <div>
           <span class="font-bold text-lg text-slate-900 dark:text-white tracking-tight">Đào Huy Cừ</span>
-          <span class="hidden sm:inline-block text-xs text-blue-600 dark:text-blue-400 font-medium ml-1.5 px-2 py-0.5 bg-blue-50 dark:bg-blue-950/60 rounded-full border border-blue-200 dark:border-blue-900">MPH</span>
+          <span
+            class="hidden sm:inline-block text-xs text-blue-600 dark:text-blue-400 font-medium ml-1.5 px-2 py-0.5 bg-blue-50 dark:bg-blue-950/60 rounded-full border border-blue-200 dark:border-blue-900">MPH</span>
         </div>
       </a>
 
       <!-- Desktop Nav -->
       <nav class="hidden md:flex items-center space-x-1 lg:space-x-2">
-        <a href="index.html" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Giới thiệu</a>
-        <a href="projects.html" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-blue-600 dark:text-blue-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Dự án</a>
-        <a href="publications.html" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Công bố khoa học</a>
-        <a href="cv.html" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Hồ sơ (CV)</a>
+        <a href="index.html"
+          class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Giới
+          thiệu</a>
+        <a href="projects.html"
+          class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-blue-600 dark:text-blue-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Dự
+          án</a>
+        <a href="publications.html"
+          class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Công
+          bố khoa học</a>
+        <a href="cv.html"
+          class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Hồ
+          sơ (CV)</a>
       </nav>
 
       <!-- Right Controls -->
       <div class="flex items-center space-x-2">
-        <button type="button" class="theme-toggle p-2 rounded-lg text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Đổi giao diện sáng/tối">
-          <svg class="theme-icon-light w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
-          <svg class="theme-icon-dark w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+        <button type="button"
+          class="theme-toggle p-2 rounded-lg text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+          aria-label="Đổi giao diện sáng/tối">
+          <svg class="theme-icon-light w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z">
+            </path>
+          </svg>
+          <svg class="theme-icon-dark w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+          </svg>
         </button>
-        <button id="mobile-menu-btn" type="button" class="md:hidden p-2 rounded-lg text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Mở menu">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        <button id="mobile-menu-btn" type="button"
+          class="md:hidden p-2 rounded-lg text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+          aria-label="Mở menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
         </button>
       </div>
     </div>
 
     <!-- Mobile Dropdown -->
-    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 px-4 pt-2 pb-4 space-y-1">
-      <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Giới thiệu</a>
-      <a href="projects.html" class="block px-3 py-2 rounded-md text-base font-medium text-blue-600 dark:text-blue-400">Dự án</a>
-      <a href="publications.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Công bố khoa học</a>
-      <a href="cv.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Hồ sơ (CV)</a>
+    <div id="mobile-menu"
+      class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 px-4 pt-2 pb-4 space-y-1">
+      <a href="index.html"
+        class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Giới
+        thiệu</a>
+      <a href="projects.html"
+        class="block px-3 py-2 rounded-md text-base font-medium text-blue-600 dark:text-blue-400">Dự án</a>
+      <a href="publications.html"
+        class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Công
+        bố khoa học</a>
+      <a href="cv.html"
+        class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Hồ
+        sơ (CV)</a>
     </div>
   </header>
 
   <!-- Page Header -->
   <section class="py-10 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400 mb-2">
+      <div
+        class="flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400 mb-2">
         <span>Dự án</span>
       </div>
       <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
@@ -95,13 +132,16 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
 
       <!-- PROJECT 1: V-MEDARCHIVE -->
-      <section id="vmedarchive" class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 md:p-10 shadow-sm">
-        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-6 mb-8">
+      <section id="vmedarchive"
+        class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 md:p-10 shadow-sm">
+        <div
+          class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-6 mb-8">
           <div>
             <div class="flex items-center gap-2 mb-2">
               <span class="badge-pill bg-blue-600 text-white">Production live</span>
               <span class="badge-pill bg-emerald-600 text-white">Google Gemini AI</span>
-              <span class="badge-pill bg-slate-100 text-slate-800 dark:bg-slate-800 dark:text-slate-300">45.000+ bài báo</span>
+              <span class="badge-pill bg-slate-100 text-slate-800 dark:bg-slate-800 dark:text-slate-300">45.000+ bài
+                báo</span>
             </div>
             <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 dark:text-white">
               V-MEDARCHIVE — Cổng tra cứu và CSDL y học Việt Nam
@@ -111,7 +151,8 @@
             </p>
           </div>
           <div class="flex items-center gap-3">
-            <a href="https://vmed-archieve.web.app" target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm bg-blue-600 hover:bg-blue-700 text-white shadow-lg shadow-blue-500/20 transition">
+            <a href="https://vmed-archieve.web.app" target="_blank"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm bg-blue-600 hover:bg-blue-700 text-white shadow-lg shadow-blue-500/20 transition">
               <i class="fas fa-external-link-alt"></i> Mở trang web
             </a>
           </div>
@@ -131,15 +172,18 @@
             <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">
               <li class="flex items-start gap-2">
                 <i class="fas fa-check-circle text-emerald-500 mt-1 shrink-0"></i>
-                <span>Tổng hợp hơn <strong>45.000 bài báo</strong> từ các tạp chí y học Việt Nam thuộc danh mục tính điểm của <strong>Hội đồng Giáo sư Nhà nước (HĐGSNN)</strong>.</span>
+                <span>Tổng hợp hơn <strong>45.000 bài báo</strong> (1997-2026) từ các tạp chí y học Việt Nam thuộc danh
+                  mục tính điểm của <strong>Hội đồng Giáo sư Nhà nước (HĐGSNN)</strong>.</span>
               </li>
               <li class="flex items-start gap-2">
                 <i class="fas fa-check-circle text-emerald-500 mt-1 shrink-0"></i>
-                <span>Hỗ trợ bác sĩ, giảng viên, học viên sau đại học (ThS, CK1, CK2, NCS) và sinh viên y khoa tra cứu tài liệu tiếng Việt.</span>
+                <span>Hỗ trợ bác sĩ, giảng viên, học viên sau đại học và sinh viên y khoa tra cứu
+                  tài liệu tiếng Việt.</span>
               </li>
               <li class="flex items-start gap-2">
                 <i class="fas fa-check-circle text-emerald-500 mt-1 shrink-0"></i>
-                <span>Cung cấp đường dẫn tới toàn văn (HTML/PDF) và trích dẫn theo chuẩn học thuật cho từng bài báo.</span>
+                <span>Cung cấp đường dẫn tới toàn văn (HTML/PDF) và trích dẫn theo chuẩn học thuật cho từng bài
+                  báo.</span>
               </li>
             </ul>
           </div>
@@ -151,11 +195,8 @@
             <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">
               <li class="flex items-start gap-2">
                 <i class="fas fa-search text-blue-500 mt-1 shrink-0"></i>
-                <span><strong>Tìm kiếm nâng cao:</strong> Hỗ trợ toán tử Boolean (AND/OR/NOT), ngoặc đơn, cụm từ trong ngoặc kép, tìm theo trường và bỏ dấu tiếng Việt.</span>
-              </li>
-              <li class="flex items-start gap-2">
-                <i class="fas fa-brain text-purple-500 mt-1 shrink-0"></i>
-                <span><strong>Tóm tắt bằng AI:</strong> Dùng Google Gemini 2.0 Flash để tóm tắt nội dung chính từ tối đa 20 bài báo mới nhất trong kết quả tìm kiếm.</span>
+                <span><strong>Tìm kiếm nâng cao:</strong> Hỗ trợ toán tử Boolean (AND/OR/NOT), ngoặc đơn, cụm từ trong
+                  ngoặc kép, tìm theo trường và bỏ dấu tiếng Việt.</span>
               </li>
               <li class="flex items-start gap-2">
                 <i class="fas fa-quote-right text-teal-500 mt-1 shrink-0"></i>
@@ -163,7 +204,8 @@
               </li>
               <li class="flex items-start gap-2">
                 <i class="fas fa-user-shield text-indigo-500 mt-1 shrink-0"></i>
-                <span><strong>Đăng nhập Google:</strong> Sử dụng Google Identity Services (OAuth 2.0 và Google One Tap).</span>
+                <span><strong>Đăng nhập Google:</strong> Sử dụng Gmail để đăng nhập hệ thống và quản lý lịch sử tìm
+                  kiếm.</span>
               </li>
             </ul>
           </div>
@@ -171,13 +213,16 @@
       </section>
 
       <!-- PROJECT 2: Power BI Public Health Dashboards -->
-      <section id="powerbi-dashboards" class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 md:p-10 shadow-sm">
-        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-6 mb-8">
+      <section id="powerbi-dashboards"
+        class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 md:p-10 shadow-sm">
+        <div
+          class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-6 mb-8">
           <div>
             <div class="flex flex-wrap items-center gap-2 mb-2">
-              <span class="badge-pill bg-yellow-100 text-yellow-800 dark:bg-yellow-950 dark:text-yellow-300">Power BI</span>
-              <span class="badge-pill bg-blue-100 text-blue-700 dark:bg-blue-950 dark:text-blue-300">Star Schema</span>
-              <span class="badge-pill bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Y tế công cộng & Dịch tễ học</span>
+              <span class="badge-pill bg-yellow-100 text-yellow-800 dark:bg-yellow-950 dark:text-yellow-300">Power
+                BI</span>
+              <span class="badge-pill bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Y tế công cộng
+                & Dịch tễ học</span>
             </div>
             <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 dark:text-white">
               Power BI Dashboard Examples — Dịch tễ học & Y tế công cộng
@@ -187,7 +232,8 @@
             </p>
           </div>
           <div class="flex items-center gap-3">
-            <a href="https://github.com/dhcvn/powerbi_example" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm bg-slate-900 hover:bg-slate-800 dark:bg-slate-100 dark:hover:bg-white text-white dark:text-slate-900 shadow-md transition">
+            <a href="https://github.com/dhcvn/powerbi_example" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm bg-slate-900 hover:bg-slate-800 dark:bg-slate-100 dark:hover:bg-white text-white dark:text-slate-900 shadow-md transition">
               <i class="fab fa-github"></i> Xem trên GitHub
             </a>
           </div>
@@ -195,11 +241,13 @@
 
         <div class="space-y-10">
           <!-- Sub-project 2.1: Vietnam TB Epidemiology Dashboard -->
-          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 p-5 md:p-7">
+          <div
+            class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 p-5 md:p-7">
             <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
               <div>
                 <div class="flex flex-wrap items-center gap-2 mb-1.5">
-                  <span class="text-xs font-bold uppercase tracking-wider text-teal-600 dark:text-teal-400">Dashboard 01 · 3 trang báo cáo</span>
+                  <span class="text-xs font-bold uppercase tracking-wider text-teal-600 dark:text-teal-400">Dashboard 01
+                    · 3 trang báo cáo</span>
                   <span class="text-xs text-slate-400">·</span>
                   <span class="text-xs text-slate-500 dark:text-slate-400">WHO Global TB Programme (11/2026)</span>
                 </div>
@@ -208,100 +256,153 @@
                 </h3>
               </div>
               <div class="flex flex-wrap items-center gap-2">
-                <a href="https://github.com/dhcvn/powerbi_example/blob/main/TB_VN_epidemiology/VNM_TBdashboard.pbix" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-yellow-100 text-yellow-800 hover:bg-yellow-200 dark:bg-yellow-950 dark:text-yellow-300 dark:hover:bg-yellow-900 transition">
+                <a href="https://github.com/dhcvn/powerbi_example/blob/main/TB_VN_epidemiology/VNM_TBdashboard.pbix"
+                  target="_blank" rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-yellow-100 text-yellow-800 hover:bg-yellow-200 dark:bg-yellow-950 dark:text-yellow-300 dark:hover:bg-yellow-900 transition">
                   <i class="fas fa-file-powerpoint"></i> File .pbix
                 </a>
-                <a href="https://github.com/dhcvn/powerbi_example/blob/main/TB_VN_epidemiology/tb_vietnam_star_schema.xlsx" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-100 text-emerald-800 hover:bg-emerald-200 dark:bg-emerald-950 dark:text-emerald-300 dark:hover:bg-emerald-900 transition">
+                <a href="https://github.com/dhcvn/powerbi_example/blob/main/TB_VN_epidemiology/tb_vietnam_star_schema.xlsx"
+                  target="_blank" rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-100 text-emerald-800 hover:bg-emerald-200 dark:bg-emerald-950 dark:text-emerald-300 dark:hover:bg-emerald-900 transition">
                   <i class="fas fa-file-excel"></i> Star Schema .xlsx
                 </a>
-                <a href="https://github.com/dhcvn/powerbi_example/tree/main/TB_VN_epidemiology" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:border-blue-500 transition">
+                <a href="https://github.com/dhcvn/powerbi_example/tree/main/TB_VN_epidemiology" target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:border-blue-500 transition">
                   <i class="fas fa-book-open"></i> Chi tiết
                 </a>
               </div>
             </div>
 
             <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
-              Dashboard theo dõi dịch tễ học bệnh <strong>Lao tại Việt Nam</strong> với mô hình dữ liệu <strong>9 bảng (Star Schema)</strong>: gánh nặng &amp; tử vong (<code>2000–2025</code>), thông báo ca bệnh (<code>1980–2025</code>), phân bố tuổi–giới &amp; yếu tố nguy cơ (<code>2025</code>), lao kháng thuốc MDR/RR-TB &amp; điều trị dự phòng TPT (<code>2015–2025</code>), kết quả điều trị (<code>2012–2024</code>) và tiến độ mục tiêu End TB của WHO.
+              Dashboard theo dõi dịch tễ học bệnh <strong>Lao tại Việt Nam</strong> với mô hình dữ liệu <strong>9 bảng
+                (Star Schema)</strong>: gánh nặng &amp; tử vong (<code>2000–2025</code>), thông báo ca bệnh
+              (<code>1980–2025</code>), phân bố tuổi–giới &amp; yếu tố nguy cơ (<code>2025</code>), lao kháng thuốc
+              MDR/RR-TB &amp; điều trị dự phòng TPT (<code>2015–2025</code>), kết quả điều trị (<code>2012–2024</code>)
+              và tiến độ mục tiêu End TB của WHO.
             </p>
 
             <!-- 3-Page Gallery -->
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-              <button type="button" class="pbi-gallery-item group text-left rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md hover:border-blue-500 dark:hover:border-blue-400 transition focus:outline-none focus:ring-2 focus:ring-blue-500" data-src="assets/img/powerbi/tb_vn_page01.png" data-caption="Vietnam TB Dashboard — Trang 1: TB Burden & Surveillance (2000–2025)">
+              <button type="button"
+                class="pbi-gallery-item group text-left rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md hover:border-blue-500 dark:hover:border-blue-400 transition focus:outline-none focus:ring-2 focus:ring-blue-500"
+                data-src="assets/img/powerbi/tb_vn_page01.png"
+                data-caption="Vietnam TB Dashboard — Trang 1: TB Burden & Surveillance (2000–2025)">
                 <div class="relative aspect-video bg-slate-900 overflow-hidden">
-                  <img src="assets/img/powerbi/tb_vn_page01.png" alt="Vietnam TB Epidemiology Dashboard - Trang 1: Burden & Surveillance" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
-                  <span class="absolute bottom-2 right-2 px-2 py-1 rounded-md text-[11px] font-semibold bg-slate-900/80 text-white opacity-90 group-hover:opacity-100">
+                  <img src="assets/img/powerbi/tb_vn_page01.png"
+                    alt="Vietnam TB Epidemiology Dashboard - Trang 1: Burden & Surveillance" loading="lazy"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                  <span
+                    class="absolute bottom-2 right-2 px-2 py-1 rounded-md text-[11px] font-semibold bg-slate-900/80 text-white opacity-90 group-hover:opacity-100">
                     <i class="fas fa-search-plus mr-1"></i>Phóng to
                   </span>
                 </div>
                 <div class="p-3">
-                  <div class="text-xs font-bold text-slate-900 dark:text-white">Trang 1 — Burden &amp; Surveillance</div>
-                  <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Ước tính mắc mới, thông báo ca bệnh &amp; tử vong</div>
+                  <div class="text-xs font-bold text-slate-900 dark:text-white">Trang 1 — Burden &amp; Surveillance
+                  </div>
+                  <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Ước tính mắc mới, thông báo ca bệnh
+                    &amp; tử vong</div>
                 </div>
               </button>
 
-              <button type="button" class="pbi-gallery-item group text-left rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md hover:border-blue-500 dark:hover:border-blue-400 transition focus:outline-none focus:ring-2 focus:ring-blue-500" data-src="assets/img/powerbi/tb_vn_page02.png" data-caption="Vietnam TB Dashboard — Trang 2: Demographics, MDR-TB & Preventive Therapy (TPT)">
+              <button type="button"
+                class="pbi-gallery-item group text-left rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md hover:border-blue-500 dark:hover:border-blue-400 transition focus:outline-none focus:ring-2 focus:ring-blue-500"
+                data-src="assets/img/powerbi/tb_vn_page02.png"
+                data-caption="Vietnam TB Dashboard — Trang 2: Demographics, MDR-TB & Preventive Therapy (TPT)">
                 <div class="relative aspect-video bg-slate-900 overflow-hidden">
-                  <img src="assets/img/powerbi/tb_vn_page02.png" alt="Vietnam TB Epidemiology Dashboard - Trang 2: Demographics, MDR-TB & TPT" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
-                  <span class="absolute bottom-2 right-2 px-2 py-1 rounded-md text-[11px] font-semibold bg-slate-900/80 text-white opacity-90 group-hover:opacity-100">
+                  <img src="assets/img/powerbi/tb_vn_page02.png"
+                    alt="Vietnam TB Epidemiology Dashboard - Trang 2: Demographics, MDR-TB & TPT" loading="lazy"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                  <span
+                    class="absolute bottom-2 right-2 px-2 py-1 rounded-md text-[11px] font-semibold bg-slate-900/80 text-white opacity-90 group-hover:opacity-100">
                     <i class="fas fa-search-plus mr-1"></i>Phóng to
                   </span>
                 </div>
                 <div class="p-3">
-                  <div class="text-xs font-bold text-slate-900 dark:text-white">Trang 2 — Demographics, MDR-TB &amp; TPT</div>
-                  <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Cấu trúc tuổi–giới, yếu tố nguy cơ &amp; Lao kháng thuốc</div>
+                  <div class="text-xs font-bold text-slate-900 dark:text-white">Trang 2 — Demographics, MDR-TB &amp; TPT
+                  </div>
+                  <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Cấu trúc tuổi–giới, yếu tố nguy cơ
+                    &amp; Lao kháng thuốc</div>
                 </div>
               </button>
 
-              <button type="button" class="pbi-gallery-item group text-left rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md hover:border-blue-500 dark:hover:border-blue-400 transition focus:outline-none focus:ring-2 focus:ring-blue-500" data-src="assets/img/powerbi/tb_vn_page03.png" data-caption="Vietnam TB Dashboard — Trang 3: WHO End TB Strategy Milestones & Treatment Outcomes">
+              <button type="button"
+                class="pbi-gallery-item group text-left rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md hover:border-blue-500 dark:hover:border-blue-400 transition focus:outline-none focus:ring-2 focus:ring-blue-500"
+                data-src="assets/img/powerbi/tb_vn_page03.png"
+                data-caption="Vietnam TB Dashboard — Trang 3: WHO End TB Strategy Milestones & Treatment Outcomes">
                 <div class="relative aspect-video bg-slate-900 overflow-hidden">
-                  <img src="assets/img/powerbi/tb_vn_page03.png" alt="Vietnam TB Epidemiology Dashboard - Trang 3: Methodology & End TB Strategy" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
-                  <span class="absolute bottom-2 right-2 px-2 py-1 rounded-md text-[11px] font-semibold bg-slate-900/80 text-white opacity-90 group-hover:opacity-100">
+                  <img src="assets/img/powerbi/tb_vn_page03.png"
+                    alt="Vietnam TB Epidemiology Dashboard - Trang 3: Methodology & End TB Strategy" loading="lazy"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                  <span
+                    class="absolute bottom-2 right-2 px-2 py-1 rounded-md text-[11px] font-semibold bg-slate-900/80 text-white opacity-90 group-hover:opacity-100">
                     <i class="fas fa-search-plus mr-1"></i>Phóng to
                   </span>
                 </div>
                 <div class="p-3">
                   <div class="text-xs font-bold text-slate-900 dark:text-white">Trang 3 — End TB &amp; Outcomes</div>
-                  <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Mục tiêu End TB, tỷ lệ điều trị thành công &amp; phương pháp</div>
+                  <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Mục tiêu End TB, tỷ lệ điều trị thành
+                    công &amp; phương pháp</div>
                 </div>
               </button>
             </div>
           </div>
 
           <!-- Sub-project 2.2: Global Age-Specific Mortality Dashboard -->
-          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 p-5 md:p-7">
+          <div
+            class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 p-5 md:p-7">
             <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
               <div>
                 <div class="flex flex-wrap items-center gap-2 mb-1.5">
-                  <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">Dashboard 02 · One-Page Executive</span>
+                  <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">Dashboard 02
+                    · One-Page Executive</span>
                   <span class="text-xs text-slate-400">·</span>
-                  <span class="text-xs text-slate-500 dark:text-slate-400">IHME Global Burden of Disease Study 2010 (187 quốc gia)</span>
+                  <span class="text-xs text-slate-500 dark:text-slate-400">IHME Global Burden of Disease Study 2010 (187
+                    quốc gia)</span>
                 </div>
                 <h3 class="text-xl font-bold text-slate-900 dark:text-white">
                   Global Age-Specific Mortality Dashboard (1970–2010)
                 </h3>
               </div>
               <div class="flex flex-wrap items-center gap-2">
-                <a href="https://github.com/dhcvn/powerbi_example/blob/main/global_mortality_2010/global_mortality_2010.pbix" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-yellow-100 text-yellow-800 hover:bg-yellow-200 dark:bg-yellow-950 dark:text-yellow-300 dark:hover:bg-yellow-900 transition">
+                <a href="https://github.com/dhcvn/powerbi_example/blob/main/global_mortality_2010/global_mortality_2010.pbix"
+                  target="_blank" rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-yellow-100 text-yellow-800 hover:bg-yellow-200 dark:bg-yellow-950 dark:text-yellow-300 dark:hover:bg-yellow-900 transition">
                   <i class="fas fa-file-powerpoint"></i> File .pbix
                 </a>
-                <a href="https://github.com/dhcvn/powerbi_example/blob/main/global_mortality_2010/global_mortality_star_schema.xlsx" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-100 text-emerald-800 hover:bg-emerald-200 dark:bg-emerald-950 dark:text-emerald-300 dark:hover:bg-emerald-900 transition">
+                <a href="https://github.com/dhcvn/powerbi_example/blob/main/global_mortality_2010/global_mortality_star_schema.xlsx"
+                  target="_blank" rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-100 text-emerald-800 hover:bg-emerald-200 dark:bg-emerald-950 dark:text-emerald-300 dark:hover:bg-emerald-900 transition">
                   <i class="fas fa-file-excel"></i> Star Schema .xlsx
                 </a>
-                <a href="https://github.com/dhcvn/powerbi_example/tree/main/global_mortality_2010" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:border-blue-500 transition">
+                <a href="https://github.com/dhcvn/powerbi_example/tree/main/global_mortality_2010" target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:border-blue-500 transition">
                   <i class="fas fa-folder-open"></i> Thư mục dự án
                 </a>
               </div>
             </div>
 
             <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
-              Dashboard 1 trang phân tích số liệu <strong>tử vong toàn cầu theo 20 nhóm tuổi và giới tính (1970–2010)</strong> tại <strong>187 quốc gia</strong>. So với năm 1970, năm 2010 tổng số ca tử vong tăng lên <strong>52,64 triệu</strong> do dân số tăng gần gấp đôi, nhưng <strong>tỷ suất tử vong thô (CDR)</strong> giảm <strong>34,8%</strong> (từ 1.174,7 xuống 766,0 trên 100.000 dân); tỷ lệ tử vong ở nhóm dưới 5 tuổi giảm từ <strong>37,9%</strong> xuống <strong>13,0%</strong>, còn nhóm từ 70 tuổi trở lên tăng từ <strong>22,4%</strong> lên <strong>42,8%</strong>.
+              Dashboard 1 trang phân tích số liệu <strong>tử vong toàn cầu theo 20 nhóm tuổi và giới tính
+                (1970–2010)</strong> tại <strong>187 quốc gia</strong>. So với năm 1970, năm 2010 tổng số ca tử vong
+              tăng lên <strong>52,64 triệu</strong> do dân số tăng gần gấp đôi, nhưng <strong>tỷ suất tử vong thô
+                (CDR)</strong> giảm <strong>34,8%</strong> (từ 1.174,7 xuống 766,0 trên 100.000 dân); tỷ lệ tử vong ở
+              nhóm dưới 5 tuổi giảm từ <strong>37,9%</strong> xuống <strong>13,0%</strong>, còn nhóm từ 70 tuổi trở lên
+              tăng từ <strong>22,4%</strong> lên <strong>42,8%</strong>.
             </p>
 
             <!-- Single Full Preview -->
-            <button type="button" class="pbi-gallery-item group block w-full text-left rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md hover:border-blue-500 dark:hover:border-blue-400 transition focus:outline-none focus:ring-2 focus:ring-blue-500" data-src="assets/img/powerbi/global_mortality_page1.png" data-caption="Global Age-Specific Mortality Overview (1970–2010) — IHME GBD 2010 across 187 Countries">
+            <button type="button"
+              class="pbi-gallery-item group block w-full text-left rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md hover:border-blue-500 dark:hover:border-blue-400 transition focus:outline-none focus:ring-2 focus:ring-blue-500"
+              data-src="assets/img/powerbi/global_mortality_page1.png"
+              data-caption="Global Age-Specific Mortality Overview (1970–2010) — IHME GBD 2010 across 187 Countries">
               <div class="relative bg-slate-900 overflow-hidden">
-                <img src="assets/img/powerbi/global_mortality_page1.png" alt="Global Age-Specific Mortality Dashboard (1970-2010)" loading="lazy" class="w-full object-cover group-hover:scale-[1.02] transition duration-300">
-                <span class="absolute bottom-3 right-3 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900/80 text-white opacity-90 group-hover:opacity-100">
+                <img src="assets/img/powerbi/global_mortality_page1.png"
+                  alt="Global Age-Specific Mortality Dashboard (1970-2010)" loading="lazy"
+                  class="w-full object-cover group-hover:scale-[1.02] transition duration-300">
+                <span
+                  class="absolute bottom-3 right-3 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900/80 text-white opacity-90 group-hover:opacity-100">
                   <i class="fas fa-search-plus mr-1.5"></i>Phóng to
                 </span>
               </div>
@@ -311,12 +412,16 @@
       </section>
 
       <!-- PROJECT 3: WHO TB Data Summary Page -->
-      <section id="who-tb" class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 md:p-10 shadow-sm">
-        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-6 mb-8">
+      <section id="who-tb"
+        class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 md:p-10 shadow-sm">
+        <div
+          class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-6 mb-8">
           <div>
             <div class="flex items-center gap-2 mb-2">
-              <span class="badge-pill bg-purple-100 text-purple-700 dark:bg-purple-950 dark:text-purple-300">Looker Studio</span>
-              <span class="badge-pill bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Báo cáo dịch tễ học</span>
+              <span class="badge-pill bg-purple-100 text-purple-700 dark:bg-purple-950 dark:text-purple-300">Looker
+                Studio</span>
+              <span class="badge-pill bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Báo cáo dịch tễ
+                học</span>
             </div>
             <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 dark:text-white">
               WHO TB Data Summary Page (Vietnam profile)
@@ -326,29 +431,41 @@
             </p>
           </div>
           <div>
-            <a href="https://lookerstudio.google.com/embed/reporting/4ca27bf7-fb8e-45dd-852f-f77524d5061c/page/LjZ2D" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
+            <a href="https://lookerstudio.google.com/embed/reporting/4ca27bf7-fb8e-45dd-852f-f77524d5061c/page/LjZ2D"
+              target="_blank"
+              class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
               <i class="fas fa-expand"></i> Mở toàn màn hình
             </a>
           </div>
         </div>
 
         <p class="text-sm md:text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
-          Trang tổng hợp số liệu bệnh lao tại Việt Nam theo báo cáo của WHO năm 2023 và 2024. Bảng 1 trình bày ước tính gánh nặng lao 5 năm (tỷ lệ mắc mới, tử vong ở người nhiễm HIV, độ bao phủ điều trị). Bảng 2 trình bày ước tính lao kháng đa thuốc (MDR/RR-TB), kèm biểu đồ chuỗi thời gian 2010–2022 và phân bố ca bệnh theo nhóm tuổi, giới tính.
+          Trang tổng hợp số liệu bệnh lao tại Việt Nam theo báo cáo của WHO năm 2023 và 2024. Bảng 1 trình bày ước tính
+          gánh nặng lao 5 năm (tỷ lệ mắc mới, tử vong ở người nhiễm HIV, độ bao phủ điều trị). Bảng 2 trình bày ước tính
+          lao kháng đa thuốc (MDR/RR-TB), kèm biểu đồ chuỗi thời gian 2010–2022 và phân bố ca bệnh theo nhóm tuổi, giới
+          tính.
         </p>
 
         <!-- Embedded Looker Studio -->
         <div class="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-sm">
-          <iframe width="100%" height="520" src="https://lookerstudio.google.com/embed/reporting/4ca27bf7-fb8e-45dd-852f-f77524d5061c/page/LjZ2D" frameborder="0" style="border:0" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
+          <iframe width="100%" height="520"
+            src="https://lookerstudio.google.com/embed/reporting/4ca27bf7-fb8e-45dd-852f-f77524d5061c/page/LjZ2D"
+            frameborder="0" style="border:0" allowfullscreen
+            sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
         </div>
       </section>
 
       <!-- PROJECT 4: Running Races Dashboard -->
-      <section id="race-map" class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 md:p-10 shadow-sm">
-        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-6 mb-8">
+      <section id="race-map"
+        class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 md:p-10 shadow-sm">
+        <div
+          class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-6 mb-8">
           <div>
             <div class="flex items-center gap-2 mb-2">
-              <span class="badge-pill bg-amber-100 text-amber-700 dark:bg-amber-950 dark:text-amber-300">Tableau Public</span>
-              <span class="badge-pill bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Phân tích thể thao</span>
+              <span class="badge-pill bg-amber-100 text-amber-700 dark:bg-amber-950 dark:text-amber-300">Tableau
+                Public</span>
+              <span class="badge-pill bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Phân tích thể
+                thao</span>
             </div>
             <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 dark:text-white">
               Running Races Performance Dashboard 2025
@@ -358,21 +475,29 @@
             </p>
           </div>
           <div>
-            <a href="https://public.tableau.com/views/race_maps/race_map?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-500 hover:bg-amber-600 text-white transition">
+            <a href="https://public.tableau.com/views/race_maps/race_map?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link"
+              target="_blank"
+              class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-amber-500 hover:bg-amber-600 text-white transition">
               <i class="fas fa-external-link-alt"></i> Mở trên Tableau Public
             </a>
           </div>
         </div>
 
         <p class="text-sm md:text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
-          Dashboard tổng hợp kết quả tại 5 giải chạy năm 2025: Aikyra Trà Vinh Cross Country Marathon, Dalat Ultra Trail, Quảng Bình Discovery Marathon, Thiên Cầm Half Marathon và VnExpress Marathon HCM Midnight. Hiển thị phân bố cự ly (distance), thời gian hoàn thành (finish time) và tốc độ trung bình (pace).
+          Dashboard tổng hợp kết quả tại 5 giải chạy năm 2025: Aikyra Trà Vinh Cross Country Marathon, Dalat Ultra
+          Trail, Quảng Bình Discovery Marathon, Thiên Cầm Half Marathon và VnExpress Marathon HCM Midnight. Hiển thị
+          phân bố cự ly (distance), thời gian hoàn thành (finish time) và tốc độ trung bình (pace).
         </p>
 
-        <div class="bg-slate-50 dark:bg-slate-800/60 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 text-center">
+        <div
+          class="bg-slate-50 dark:bg-slate-800/60 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 text-center">
           <p class="text-sm text-slate-600 dark:text-slate-300 mb-4">
-            Do Tableau Public hạn chế nhúng iframe trên trình duyệt di động, bạn có thể xem trực tiếp dashboard tại liên kết sau:
+            Do Tableau Public hạn chế nhúng iframe trên trình duyệt di động, bạn có thể xem trực tiếp dashboard tại liên
+            kết sau:
           </p>
-          <a href="https://public.tableau.com/views/race_maps/race_map?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm bg-blue-600 hover:bg-blue-700 text-white shadow-md transition">
+          <a href="https://public.tableau.com/views/race_maps/race_map?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link"
+            target="_blank"
+            class="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm bg-blue-600 hover:bg-blue-700 text-white shadow-md transition">
             <i class="fas fa-chart-line"></i> Xem trên Tableau Public
           </a>
         </div>
@@ -382,30 +507,41 @@
   </main>
 
   <!-- Footer -->
-  <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 py-8 text-center text-sm text-slate-500 dark:text-slate-400">
+  <footer
+    class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 py-8 text-center text-sm text-slate-500 dark:text-slate-400">
     <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <p>&copy; 2026 Đào Huy Cừ (Cừ Đào).</p>
+      <p>&copy; 2026 Đào Huy Cừ (Cu Dao).</p>
       <div class="flex items-center space-x-4">
-        <a href="https://github.com/dhcvn" target="_blank" class="hover:text-slate-800 dark:hover:text-slate-200"><i class="fab fa-github"></i> GitHub</a>
-        <a href="https://linkedin.com/in/cu-dao-huy-b4b6aa13a" target="_blank" class="hover:text-slate-800 dark:hover:text-slate-200"><i class="fab fa-linkedin"></i> LinkedIn</a>
-        <a href="mailto:huycubn119@gmail.com" class="hover:text-slate-800 dark:hover:text-slate-200"><i class="fas fa-envelope"></i> Liên hệ</a>
+        <a href="https://github.com/dhcvn" target="_blank" class="hover:text-slate-800 dark:hover:text-slate-200"><i
+            class="fab fa-github"></i> GitHub</a>
+        <a href="mailto:huycubn119@gmail.com" class="hover:text-slate-800 dark:hover:text-slate-200"><i
+            class="fas fa-envelope"></i> Liên hệ</a>
       </div>
     </div>
   </footer>
 
   <!-- Image Lightbox Modal for Power BI Dashboards -->
-  <div id="pbi-lightbox" class="fixed inset-0 z-[100] hidden items-center justify-center bg-slate-950/90 p-4 sm:p-6 backdrop-blur-sm" role="dialog" aria-modal="true" aria-label="Xem phóng to ảnh dashboard">
-    <button id="pbi-lightbox-close" type="button" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition" aria-label="Đóng">
+  <div id="pbi-lightbox"
+    class="fixed inset-0 z-[100] hidden items-center justify-center bg-slate-950/90 p-4 sm:p-6 backdrop-blur-sm"
+    role="dialog" aria-modal="true" aria-label="Xem phóng to ảnh dashboard">
+    <button id="pbi-lightbox-close" type="button"
+      class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition"
+      aria-label="Đóng">
       <i class="fas fa-times text-lg"></i>
     </button>
-    <button id="pbi-lightbox-prev" type="button" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition" aria-label="Ảnh trước">
+    <button id="pbi-lightbox-prev" type="button"
+      class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition"
+      aria-label="Ảnh trước">
       <i class="fas fa-chevron-left"></i>
     </button>
-    <button id="pbi-lightbox-next" type="button" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition" aria-label="Ảnh tiếp theo">
+    <button id="pbi-lightbox-next" type="button"
+      class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition"
+      aria-label="Ảnh tiếp theo">
       <i class="fas fa-chevron-right"></i>
     </button>
     <div class="max-w-6xl w-full flex flex-col items-center">
-      <img id="pbi-lightbox-img" src="" alt="" class="max-h-[82vh] w-auto max-w-full rounded-xl shadow-2xl border border-white/10">
+      <img id="pbi-lightbox-img" src="" alt=""
+        class="max-h-[82vh] w-auto max-w-full rounded-xl shadow-2xl border border-white/10">
       <div class="mt-3 flex items-center gap-3 text-center text-sm text-slate-200">
         <span id="pbi-lightbox-caption" class="font-medium"></span>
         <span id="pbi-lightbox-counter" class="text-xs px-2 py-0.5 rounded-full bg-white/10 text-slate-300"></span>
@@ -416,53 +552,54 @@
   <!-- Scripts -->
   <script src="assets/js/main.js"></script>
   <script>
-    (function () {
-      const items = Array.from(document.querySelectorAll('.pbi-gallery-item'));
-      const modal = document.getElementById('pbi-lightbox');
-      const imgEl = document.getElementById('pbi-lightbox-img');
-      const captionEl = document.getElementById('pbi-lightbox-caption');
-      const counterEl = document.getElementById('pbi-lightbox-counter');
-      const closeBtn = document.getElementById('pbi-lightbox-close');
-      const prevBtn = document.getElementById('pbi-lightbox-prev');
-      const nextBtn = document.getElementById('pbi-lightbox-next');
+      (function () {
+        const items = Array.from(document.querySelectorAll('.pbi-gallery-item'));
+        const modal = document.getElementById('pbi-lightbox');
+        const imgEl = document.getElementById('pbi-lightbox-img');
+        const captionEl = document.getElementById('pbi-lightbox-caption');
+        const counterEl = document.getElementById('pbi-lightbox-counter');
+        const closeBtn = document.getElementById('pbi-lightbox-close');
+        const prevBtn = document.getElementById('pbi-lightbox-prev');
+        const nextBtn = document.getElementById('pbi-lightbox-next');
 
-      if (!items.length || !modal) return;
-      let currentIndex = 0;
+        if (!items.length || !modal) return;
+        let currentIndex = 0;
 
-      function showImage(index) {
-        currentIndex = (index + items.length) % items.length;
-        const item = items[currentIndex];
-        imgEl.src = item.dataset.src;
-        imgEl.alt = item.dataset.caption || '';
-        captionEl.textContent = item.dataset.caption || '';
-        counterEl.textContent = `${currentIndex + 1} / ${items.length}`;
-      }
+        function showImage(index) {
+          currentIndex = (index + items.length) % items.length;
+          const item = items[currentIndex];
+          imgEl.src = item.dataset.src;
+          imgEl.alt = item.dataset.caption || '';
+          captionEl.textContent = item.dataset.caption || '';
+          counterEl.textContent = `${currentIndex + 1} / ${items.length}`;
+        }
 
-      function openModal(index) {
-        showImage(index);
-        modal.classList.remove('hidden');
-        modal.classList.add('flex');
-        document.body.style.overflow = 'hidden';
-      }
+        function openModal(index) {
+          showImage(index);
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+          document.body.style.overflow = 'hidden';
+        }
 
-      function closeModal() {
-        modal.classList.add('hidden');
-        modal.classList.remove('flex');
-        document.body.style.overflow = '';
-      }
+        function closeModal() {
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+          document.body.style.overflow = '';
+        }
 
-      items.forEach((item, idx) => item.addEventListener('click', () => openModal(idx)));
-      closeBtn.addEventListener('click', closeModal);
-      prevBtn.addEventListener('click', () => showImage(currentIndex - 1));
-      nextBtn.addEventListener('click', () => showImage(currentIndex + 1));
-      modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
-      document.addEventListener('keydown', (e) => {
-        if (modal.classList.contains('hidden')) return;
-        if (e.key === 'Escape') closeModal();
-        if (e.key === 'ArrowLeft') showImage(currentIndex - 1);
-        if (e.key === 'ArrowRight') showImage(currentIndex + 1);
-      });
-    })();
+        items.forEach((item, idx) => item.addEventListener('click', () => openModal(idx)));
+        closeBtn.addEventListener('click', closeModal);
+        prevBtn.addEventListener('click', () => showImage(currentIndex - 1));
+        nextBtn.addEventListener('click', () => showImage(currentIndex + 1));
+        modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+        document.addEventListener('keydown', (e) => {
+          if (modal.classList.contains('hidden')) return;
+          if (e.key === 'Escape') closeModal();
+          if (e.key === 'ArrowLeft') showImage(currentIndex - 1);
+          if (e.key === 'ArrowRight') showImage(currentIndex + 1);
+        });
+      })();
   </script>
 </body>
+
 </html>
