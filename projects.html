@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dự án nghiên cứu & dữ liệu | Đào Huy Cừ (Cừ Đào)</title>
-  <meta name="description" content="Danh mục các dự án nghiên cứu y tế công cộng, cổng tra cứu dữ liệu bài báo y học V-MEDARCHIVE, dashboard dịch tễ học lao WHO và phân tích hiệu suất thể thao của Đào Huy Cừ (Cừ Đào).">
+  <meta name="description" content="Danh mục các dự án nghiên cứu y tế công cộng, cổng tra cứu dữ liệu bài báo y học V-MEDARCHIVE, bộ Power BI Dashboard dịch tễ học, dashboard lao WHO và phân tích hiệu suất thể thao của Đào Huy Cừ (Cừ Đào).">
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -170,7 +170,147 @@
         </div>
       </section>
 
-      <!-- PROJECT 2: WHO TB Data Summary Page -->
+      <!-- PROJECT 2: Power BI Public Health Dashboards -->
+      <section id="powerbi-dashboards" class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 md:p-10 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-6 mb-8">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="badge-pill bg-yellow-100 text-yellow-800 dark:bg-yellow-950 dark:text-yellow-300">Power BI</span>
+              <span class="badge-pill bg-blue-100 text-blue-700 dark:bg-blue-950 dark:text-blue-300">Star Schema</span>
+              <span class="badge-pill bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Y tế công cộng & Dịch tễ học</span>
+            </div>
+            <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 dark:text-white">
+              Power BI Dashboard Examples — Dịch tễ học & Y tế công cộng
+            </h2>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">
+              Bộ 2 dự án Power BI Dashboard mẫu xây dựng theo kiến trúc Star Schema, kèm dữ liệu chuẩn hóa (.xlsx) và file báo cáo hoàn chỉnh (.pbix)
+            </p>
+          </div>
+          <div class="flex items-center gap-3">
+            <a href="https://github.com/dhcvn/powerbi_example" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm bg-slate-900 hover:bg-slate-800 dark:bg-slate-100 dark:hover:bg-white text-white dark:text-slate-900 shadow-md transition">
+              <i class="fab fa-github"></i> Xem trên GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="space-y-10">
+          <!-- Sub-project 2.1: Vietnam TB Epidemiology Dashboard -->
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 p-5 md:p-7">
+            <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+              <div>
+                <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                  <span class="text-xs font-bold uppercase tracking-wider text-teal-600 dark:text-teal-400">Dashboard 01 · 3 trang báo cáo</span>
+                  <span class="text-xs text-slate-400">·</span>
+                  <span class="text-xs text-slate-500 dark:text-slate-400">WHO Global TB Programme (11/2026)</span>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 dark:text-white">
+                  Vietnam TB Epidemiology Dashboard
+                </h3>
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <a href="https://github.com/dhcvn/powerbi_example/blob/main/TB_VN_epidemiology/VNM_TBdashboard.pbix" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-yellow-100 text-yellow-800 hover:bg-yellow-200 dark:bg-yellow-950 dark:text-yellow-300 dark:hover:bg-yellow-900 transition">
+                  <i class="fas fa-file-powerpoint"></i> File .pbix
+                </a>
+                <a href="https://github.com/dhcvn/powerbi_example/blob/main/TB_VN_epidemiology/tb_vietnam_star_schema.xlsx" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-100 text-emerald-800 hover:bg-emerald-200 dark:bg-emerald-950 dark:text-emerald-300 dark:hover:bg-emerald-900 transition">
+                  <i class="fas fa-file-excel"></i> Star Schema .xlsx
+                </a>
+                <a href="https://github.com/dhcvn/powerbi_example/tree/main/TB_VN_epidemiology" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:border-blue-500 transition">
+                  <i class="fas fa-book-open"></i> Chi tiết
+                </a>
+              </div>
+            </div>
+
+            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
+              Dashboard giám sát dịch tễ học bệnh <strong>Lao tại Việt Nam</strong> với mô hình dữ liệu <strong>9 bảng Star Schema</strong>: theo dõi gánh nặng &amp; tử vong (<code>2000–2025</code>), thông báo ca bệnh (<code>1980–2025</code>), phân bố tuổi–giới &amp; yếu tố nguy cơ (<code>2025</code>), Lao kháng thuốc MDR/RR-TB &amp; điều trị dự phòng TPT (<code>2015–2025</code>), kết quả điều trị (<code>2012–2024</code>) và tiến độ mục tiêu chiến lược End TB của WHO.
+            </p>
+
+            <!-- 3-Page Gallery -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <button type="button" class="pbi-gallery-item group text-left rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md hover:border-blue-500 dark:hover:border-blue-400 transition focus:outline-none focus:ring-2 focus:ring-blue-500" data-src="assets/img/powerbi/tb_vn_page01.png" data-caption="Vietnam TB Dashboard — Trang 1: TB Burden & Surveillance (2000–2025)">
+                <div class="relative aspect-video bg-slate-900 overflow-hidden">
+                  <img src="assets/img/powerbi/tb_vn_page01.png" alt="Vietnam TB Epidemiology Dashboard - Trang 1: Burden & Surveillance" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                  <span class="absolute bottom-2 right-2 px-2 py-1 rounded-md text-[11px] font-semibold bg-slate-900/80 text-white opacity-90 group-hover:opacity-100">
+                    <i class="fas fa-search-plus mr-1"></i>Phóng to
+                  </span>
+                </div>
+                <div class="p-3">
+                  <div class="text-xs font-bold text-slate-900 dark:text-white">Trang 1 — Burden &amp; Surveillance</div>
+                  <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Ước tính mắc mới, thông báo ca bệnh &amp; tử vong</div>
+                </div>
+              </button>
+
+              <button type="button" class="pbi-gallery-item group text-left rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md hover:border-blue-500 dark:hover:border-blue-400 transition focus:outline-none focus:ring-2 focus:ring-blue-500" data-src="assets/img/powerbi/tb_vn_page02.png" data-caption="Vietnam TB Dashboard — Trang 2: Demographics, MDR-TB & Preventive Therapy (TPT)">
+                <div class="relative aspect-video bg-slate-900 overflow-hidden">
+                  <img src="assets/img/powerbi/tb_vn_page02.png" alt="Vietnam TB Epidemiology Dashboard - Trang 2: Demographics, MDR-TB & TPT" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                  <span class="absolute bottom-2 right-2 px-2 py-1 rounded-md text-[11px] font-semibold bg-slate-900/80 text-white opacity-90 group-hover:opacity-100">
+                    <i class="fas fa-search-plus mr-1"></i>Phóng to
+                  </span>
+                </div>
+                <div class="p-3">
+                  <div class="text-xs font-bold text-slate-900 dark:text-white">Trang 2 — Demographics, MDR-TB &amp; TPT</div>
+                  <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Cấu trúc tuổi–giới, yếu tố nguy cơ &amp; Lao kháng thuốc</div>
+                </div>
+              </button>
+
+              <button type="button" class="pbi-gallery-item group text-left rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md hover:border-blue-500 dark:hover:border-blue-400 transition focus:outline-none focus:ring-2 focus:ring-blue-500" data-src="assets/img/powerbi/tb_vn_page03.png" data-caption="Vietnam TB Dashboard — Trang 3: WHO End TB Strategy Milestones & Treatment Outcomes">
+                <div class="relative aspect-video bg-slate-900 overflow-hidden">
+                  <img src="assets/img/powerbi/tb_vn_page03.png" alt="Vietnam TB Epidemiology Dashboard - Trang 3: Methodology & End TB Strategy" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                  <span class="absolute bottom-2 right-2 px-2 py-1 rounded-md text-[11px] font-semibold bg-slate-900/80 text-white opacity-90 group-hover:opacity-100">
+                    <i class="fas fa-search-plus mr-1"></i>Phóng to
+                  </span>
+                </div>
+                <div class="p-3">
+                  <div class="text-xs font-bold text-slate-900 dark:text-white">Trang 3 — End TB &amp; Outcomes</div>
+                  <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Mục tiêu End TB, tỷ lệ điều trị thành công &amp; phương pháp</div>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Sub-project 2.2: Global Age-Specific Mortality Dashboard -->
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 p-5 md:p-7">
+            <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+              <div>
+                <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                  <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">Dashboard 02 · One-Page Executive</span>
+                  <span class="text-xs text-slate-400">·</span>
+                  <span class="text-xs text-slate-500 dark:text-slate-400">IHME Global Burden of Disease Study 2010 (187 quốc gia)</span>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 dark:text-white">
+                  Global Age-Specific Mortality Dashboard (1970–2010)
+                </h3>
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <a href="https://github.com/dhcvn/powerbi_example/blob/main/global_mortality_2010/global_mortality_2010.pbix" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-yellow-100 text-yellow-800 hover:bg-yellow-200 dark:bg-yellow-950 dark:text-yellow-300 dark:hover:bg-yellow-900 transition">
+                  <i class="fas fa-file-powerpoint"></i> File .pbix
+                </a>
+                <a href="https://github.com/dhcvn/powerbi_example/blob/main/global_mortality_2010/global_mortality_star_schema.xlsx" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-100 text-emerald-800 hover:bg-emerald-200 dark:bg-emerald-950 dark:text-emerald-300 dark:hover:bg-emerald-900 transition">
+                  <i class="fas fa-file-excel"></i> Star Schema .xlsx
+                </a>
+                <a href="https://github.com/dhcvn/powerbi_example/tree/main/global_mortality_2010" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:border-blue-500 transition">
+                  <i class="fas fa-folder-open"></i> Thư mục dự án
+                </a>
+              </div>
+            </div>
+
+            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
+              Dashboard điều hành 1 trang phân tích <strong>chuyển dịch tử vong toàn cầu theo 20 nhóm tuổi và giới tính (1970–2010)</strong> tại <strong>187 quốc gia</strong>. Giai đoạn 1970–2010, tổng số ca tử vong tăng lên <strong>52,64 triệu</strong> do dân số tăng gần gấp đôi, nhưng <strong>tỷ suất tử vong thô (CDR)</strong> giảm mạnh <strong>-34,8%</strong> (từ 1.174,7 xuống 766,0 / 100.000 dân); tỷ trọng tử vong dưới 5 tuổi giảm từ <strong>37,9%</strong> xuống <strong>13,0%</strong> trong khi nhóm cao tuổi (70+) tăng từ <strong>22,4%</strong> lên <strong>42,8%</strong>.
+            </p>
+
+            <!-- Single Full Preview -->
+            <button type="button" class="pbi-gallery-item group block w-full text-left rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md hover:border-blue-500 dark:hover:border-blue-400 transition focus:outline-none focus:ring-2 focus:ring-blue-500" data-src="assets/img/powerbi/global_mortality_page1.png" data-caption="Global Age-Specific Mortality Overview (1970–2010) — IHME GBD 2010 across 187 Countries">
+              <div class="relative bg-slate-900 overflow-hidden">
+                <img src="assets/img/powerbi/global_mortality_page1.png" alt="Global Age-Specific Mortality Dashboard (1970-2010)" loading="lazy" class="w-full object-cover group-hover:scale-[1.02] transition duration-300">
+                <span class="absolute bottom-3 right-3 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900/80 text-white opacity-90 group-hover:opacity-100">
+                  <i class="fas fa-search-plus mr-1.5"></i>Nhấn để phóng to ảnh đầy đủ
+                </span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECT 3: WHO TB Data Summary Page -->
       <section id="who-tb" class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 md:p-10 shadow-sm">
         <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-6 mb-8">
           <div>
@@ -202,7 +342,7 @@
         </div>
       </section>
 
-      <!-- PROJECT 3: Running Races Dashboard -->
+      <!-- PROJECT 4: Running Races Dashboard -->
       <section id="race-map" class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 md:p-10 shadow-sm">
         <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-6 mb-8">
           <div>
@@ -253,7 +393,76 @@
     </div>
   </footer>
 
+  <!-- Image Lightbox Modal for Power BI Dashboards -->
+  <div id="pbi-lightbox" class="fixed inset-0 z-[100] hidden items-center justify-center bg-slate-950/90 p-4 sm:p-6 backdrop-blur-sm" role="dialog" aria-modal="true" aria-label="Xem phóng to ảnh dashboard">
+    <button id="pbi-lightbox-close" type="button" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition" aria-label="Đóng">
+      <i class="fas fa-times text-lg"></i>
+    </button>
+    <button id="pbi-lightbox-prev" type="button" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition" aria-label="Ảnh trước">
+      <i class="fas fa-chevron-left"></i>
+    </button>
+    <button id="pbi-lightbox-next" type="button" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition" aria-label="Ảnh tiếp theo">
+      <i class="fas fa-chevron-right"></i>
+    </button>
+    <div class="max-w-6xl w-full flex flex-col items-center">
+      <img id="pbi-lightbox-img" src="" alt="" class="max-h-[82vh] w-auto max-w-full rounded-xl shadow-2xl border border-white/10">
+      <div class="mt-3 flex items-center gap-3 text-center text-sm text-slate-200">
+        <span id="pbi-lightbox-caption" class="font-medium"></span>
+        <span id="pbi-lightbox-counter" class="text-xs px-2 py-0.5 rounded-full bg-white/10 text-slate-300"></span>
+      </div>
+    </div>
+  </div>
+
   <!-- Scripts -->
   <script src="assets/js/main.js"></script>
+  <script>
+    (function () {
+      const items = Array.from(document.querySelectorAll('.pbi-gallery-item'));
+      const modal = document.getElementById('pbi-lightbox');
+      const imgEl = document.getElementById('pbi-lightbox-img');
+      const captionEl = document.getElementById('pbi-lightbox-caption');
+      const counterEl = document.getElementById('pbi-lightbox-counter');
+      const closeBtn = document.getElementById('pbi-lightbox-close');
+      const prevBtn = document.getElementById('pbi-lightbox-prev');
+      const nextBtn = document.getElementById('pbi-lightbox-next');
+
+      if (!items.length || !modal) return;
+      let currentIndex = 0;
+
+      function showImage(index) {
+        currentIndex = (index + items.length) % items.length;
+        const item = items[currentIndex];
+        imgEl.src = item.dataset.src;
+        imgEl.alt = item.dataset.caption || '';
+        captionEl.textContent = item.dataset.caption || '';
+        counterEl.textContent = `${currentIndex + 1} / ${items.length}`;
+      }
+
+      function openModal(index) {
+        showImage(index);
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      items.forEach((item, idx) => item.addEventListener('click', () => openModal(idx)));
+      closeBtn.addEventListener('click', closeModal);
+      prevBtn.addEventListener('click', () => showImage(currentIndex - 1));
+      nextBtn.addEventListener('click', () => showImage(currentIndex + 1));
+      modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+      document.addEventListener('keydown', (e) => {
+        if (modal.classList.contains('hidden')) return;
+        if (e.key === 'Escape') closeModal();
+        if (e.key === 'ArrowLeft') showImage(currentIndex - 1);
+        if (e.key === 'ArrowRight') showImage(currentIndex + 1);
+      });
+    })();
+  </script>
 </body>
 </html>
