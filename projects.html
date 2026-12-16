@@ -411,7 +411,78 @@
         </div>
       </section>
 
-      <!-- PROJECT 3: WHO TB Data Summary Page -->
+      <!-- PROJECT 3: med-office-translate -->
+      <section id="med-office-translate"
+        class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 md:p-10 shadow-sm">
+        <div
+          class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-6 mb-8">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="badge-pill bg-emerald-600 text-white">Gemini Skill</span>
+              <span class="badge-pill bg-blue-100 text-blue-800 dark:bg-blue-950 dark:text-blue-300">Python
+                stdlib</span>
+              <span class="badge-pill bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300">Open Source
+                (.docx / .xlsx / .pptx)</span>
+            </div>
+            <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 dark:text-white">
+              med-office-translate — Skill biên dịch tài liệu Y học song ngữ Anh ↔ Việt
+            </h2>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">
+              Biên dịch tài liệu Word, Excel, PowerPoint chuyên ngành Y khoa &amp; Bệnh lao, giữ nguyên 100% định dạng gốc theo kiến trúc Luka-Loop
+            </p>
+          </div>
+          <div class="flex items-center gap-3">
+            <a href="https://github.com/dhcvn/med-office-translate" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm bg-slate-900 hover:bg-slate-800 dark:bg-slate-100 dark:hover:bg-white text-white dark:text-slate-900 shadow-md transition">
+              <i class="fab fa-github"></i> Xem trên GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div>
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2 mb-3">
+              <i class="fas fa-file-medical text-blue-500"></i> Tổng quan &amp; Kiến trúc
+            </h3>
+            <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check-circle text-emerald-500 mt-1 shrink-0"></i>
+                <span><strong>Lossless OpenXML Patching:</strong> Bóc tách và vá ngược bản dịch trực tiếp trên cấu trúc XML của tệp <code>.docx</code>, <code>.xlsx</code>, <code>.pptx</code> bằng Python 3 chuẩn (không cần Internet hay <code>pip install</code>).</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check-circle text-emerald-500 mt-1 shrink-0"></i>
+                <span><strong>Bảo toàn 100% định dạng &amp; công thức:</strong> Giữ nguyên font chữ, bảng biểu, ô gộp, biểu đồ, SmartArt, ghi chú diễn giả (<code>notesSlide</code>) và tuyệt đối không thay đổi công thức Excel (<code>&lt;f&gt;</code>) hay mã bệnh ICD.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check-circle text-emerald-500 mt-1 shrink-0"></i>
+                <span><strong>Tương thích Gemini Task &amp; Antigravity:</strong> Đóng gói chuẩn Skill (<code>SKILL.md</code>), dễ dàng import file <code>.zip</code> lên Gemini App hoặc chạy trực tiếp trong Antigravity.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2 mb-3">
+              <i class="fas fa-language text-amber-500"></i> Chuẩn hóa thuật ngữ &amp; Kiểm định
+            </h3>
+            <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300">
+              <li class="flex items-start gap-2">
+                <i class="fas fa-book-medical text-blue-500 mt-1 shrink-0"></i>
+                <span><strong>Bộ thuật ngữ Y khoa &amp; Bệnh Lao (TB Termbase):</strong> Tích hợp <strong>102 thuật ngữ</strong> chuyên ngành Lao chuẩn hóa theo 6 nhóm (chẩn đoán, thuốc &amp; phác đồ, phân loại ca bệnh, ADR, chương trình chống lao, đối tượng đặc biệt), tên thuốc INN và danh pháp vi sinh Latin.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fas fa-sync-alt text-teal-500 mt-1 shrink-0"></i>
+                <span><strong>Luka-Loop Batching:</strong> Chia nhỏ tài liệu theo lô kèm bảng thuật ngữ lũy tiến (<code>glossary.md</code>) giúp nhất quán 100% thuật ngữ từ đầu đến cuối tài liệu dài.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fas fa-shield-alt text-indigo-500 mt-1 shrink-0"></i>
+                <span><strong>Auto-QA &amp; Toàn vẹn dữ liệu:</strong> Tự động kiểm tra đủ 100% đoạn dịch, hợp lệ XML/ZIP, bảo toàn công thức và đối chiếu mã băm SHA-256.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECT 4: WHO TB Data Summary Page -->
       <section id="who-tb"
         class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 md:p-10 shadow-sm">
         <div
@@ -455,7 +526,7 @@
         </div>
       </section>
 
-      <!-- PROJECT 4: Running Races Dashboard -->
+      <!-- PROJECT 5: Running Races Dashboard -->
       <section id="race-map"
         class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 p-6 md:p-10 shadow-sm">
         <div
